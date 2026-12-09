@@ -1,10 +1,10 @@
-# KR-1 Ramming Scale
+# 💥 KR-1 Ramming Scale Mod
 
-A World of Tanks client mod that displays KR-1 hit effects based on the damage you deal.
+🎮 A World of Tanks client mod that displays KR-1 hit effects based on the damage you deal.
 
-![KR-1 hit effects in World of Tanks](./ramming.gif)
+<img src="./ramming.gif" alt="KR-1 hit effects in World of Tanks" width="100%">
 
-## Installation
+## 📦 Installation
 
 1. Close World of Tanks.
 2. Remove any previous KR-1 Ramming Scale or RammingFxAll package from your game’s mod folder.
@@ -14,10 +14,10 @@ A World of Tanks client mod that displays KR-1 hit effects based on the damage y
 
 This build targets World of Tanks client version **2.4.2.1**.
 
-## Usage
+## 🎯 Usage
 
 Enter a battle and deal damage. The mod automatically selects the effect for each hit. Install only one KR-1 Ramming Scale variant at a time.
 
-## License
+## 📄 License
 
 Original modifications and documentation are licensed under the [MIT License](./LICENSE). World of Tanks assets and third-party mod components remain subject to their respective licenses.
