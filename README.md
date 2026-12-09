@@ -4,6 +4,8 @@
 
 <img src="./ramming.gif" alt="KR-1 hit effects in World of Tanks" width="100%">
 
+*GIF preview shown at 0.5× speed.*
+
 ## 📦 Installation
 
 1. Close World of Tanks.
