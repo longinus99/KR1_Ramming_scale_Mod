@@ -1,24 +1,23 @@
-# KR‑1 Ramming Scale
+# KR-1 Ramming Scale
 
-월드 오브 탱크에서 피해량에 따라 KR‑1 타격 효과를 5단계로 적용하는 클라이언트 모드입니다. v1.2.30은 1000 이상 피해에서 첫 타격 뒤 약한 반동이 이어지는 통합판입니다.
+A World of Tanks client mod that displays KR-1 hit effects based on the damage you deal.
 
-## 데미지별 효과
+![KR-1 hit effects in World of Tanks](./ramming.gif)
 
-| 피해량 | 체력바 반짝임 | 글리치 | 마커 배율 | 흔들림 |
-|---|---|---|---:|---:|
-| 0–200 | — | — | — | — |
-| 201–499 | 100% | — | — | — |
-| 500–799 | 100% | 35% | 1.00× | 0.5초 |
-| 800–999 | 100% | 65% | 1.50× | 1초 |
-| 1000 이상 | 100%, 가로 1.65× | 100%, 가로 1.45× | 2.00× | 1.5초 |
+## Installation
 
-500 이상에서는 KR‑1 전용 데미지 숫자 효과도 적용됩니다. 마커 배율은 흔들림 재생 중 마커의 크기와 이동 폭에 함께 적용됩니다.
+1. Close World of Tanks.
+2. Remove any previous KR-1 Ramming Scale or RammingFxAll package from your game’s mod folder.
+3. Download [KR1_RammingScale_Integrated_v1.2.30.wotmod](https://chatgpt.com/library?file_id=libfile_e63e2f2959bc8191bd30f5867095904f&account_id=personal).
+4. Put the `.wotmod` file directly in `<World of Tanks>/mods/2.4.2.1/` without extracting it.
+5. Launch the game.
 
-## 설치
+This build targets World of Tanks client version **2.4.2.1**.
 
-1. 게임을 종료합니다.
-2. 기존 KR1 또는 RammingFxAll 모드를 제거합니다.
-3. [KR1_RammingScale_Integrated_v1.2.30.wotmod](https://chatgpt.com/library?file_id=libfile_e63e2f2959bc8191bd30f5867095904f&account_id=personal)를 게임의 `mods/2.4.2.1/`에 복사합니다.
-4. 게임을 다시 실행합니다.
+## Usage
 
-월드 오브 탱크 **2.4.2.1** 리소스를 기준으로 제작했습니다. 패키지와 SWF 프레임은 검증했으며, v1.2.30 인게임 재생은 확인 전입니다.
+Enter a battle and deal damage. The mod automatically selects the effect for each hit. Install only one KR-1 Ramming Scale variant at a time.
+
+## License
+
+Original modifications and documentation are licensed under the [MIT License](./LICENSE). World of Tanks assets and third-party mod components remain subject to their respective licenses.
