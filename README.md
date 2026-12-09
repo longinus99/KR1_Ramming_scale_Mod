@@ -9,10 +9,10 @@
 1. Close World of Tanks.
 2. Remove any previous KR-1 Ramming Scale or RammingFxAll package from your game’s mod folder.
 3. Download `KR1_RammingScale_Integrated_v1.2.30.wotmod` from [Releases](https://github.com/longinus99/kr1-ramming-scale/releases).
-4. Put the `.wotmod` file directly in `<World of Tanks>/mods/2.4.2.1/` without extracting it.
+4. Put the `.wotmod` file directly in `<World of Tanks>/mods/` without extracting it.
 5. Launch the game.
 
-This build targets World of Tanks client version **2.4.2.1**.
+
 
 ## 🎯 Usage
 
