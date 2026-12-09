@@ -14,6 +14,10 @@
 
 
 
+## 🎛️ Fixed-Stage Presets
+
+To download an individual stage, open [Fixed-Stage Presets](./Fixed-Stage%20Presets), select the `.wotmod` file you want, and click **Download raw file**.
+
 ## 🎯 Usage
 
 Enter a battle and deal damage. The mod automatically selects the effect for each hit. Install only one KR-1 Ramming Scale variant at a time.
