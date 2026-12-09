@@ -18,7 +18,7 @@
 
 1. 게임을 종료합니다.
 2. 기존 KR1 또는 RammingFxAll 모드를 제거합니다.
-3. [KR1_RammingScale_Integrated_v1.2.30.wotmod](./KR1_RammingScale_Integrated_v1.2.30.wotmod)를 게임의 `mods/2.4.2.1/`에 복사합니다.
+3. [KR1_RammingScale_Integrated_v1.2.30.wotmod](https://chatgpt.com/library?file_id=libfile_e63e2f2959bc8191bd30f5867095904f&account_id=personal)를 게임의 `mods/2.4.2.1/`에 복사합니다.
 4. 게임을 다시 실행합니다.
 
 월드 오브 탱크 **2.4.2.1** 리소스를 기준으로 제작했습니다. 패키지와 SWF 프레임은 검증했으며, v1.2.30 인게임 재생은 확인 전입니다.
