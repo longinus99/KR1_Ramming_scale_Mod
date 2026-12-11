@@ -24,6 +24,10 @@ To download an individual stage, open [Fixed-Stage Presets](./Fixed-Stage%20Pres
 
 Enter a battle and deal damage. The mod automatically selects the effect for each hit. Install only one KR-1 Ramming Scale variant at a time.
 
+## 🙏 Credits
+
+This mod builds on [wot-ramming-fx](https://github.com/caffentrager/wot-ramming-fx) by [caffentrager](https://github.com/caffentrager).
+
 ## 📄 License
 
 Original modifications and documentation are licensed under the [MIT License](./LICENSE). World of Tanks assets and third-party mod components remain subject to their respective licenses.
