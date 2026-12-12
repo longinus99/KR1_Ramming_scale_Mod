@@ -6,6 +6,13 @@
 
 *GIF preview shown at 0.5× speed.*
 
+## Requirements
+
+The in-game settings UI requires both of these mods.
+
+- **OpenWG Gameface**
+- **ModsList API**
+
 ## 📦 Installation
 
 1. Close World of Tanks.
@@ -18,7 +25,7 @@
 
 ## 🎛️ In-game Settings
 
-Install **OpenWG Gameface** and **ModsList API** to use the in-game settings UI. In the Garage, open the mods menu and select **KR-1 Ramming FX**. Save your settings to apply them from the next battle.
+In the Garage, open the mods menu and select **KR-1 Ramming FX**. Save your settings to apply them from the next battle.
 
 ### Damage-Based
 
